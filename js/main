@@ -1,0 +1,20 @@
+// Hero Slideshow
+let slides = document.querySelectorAll(".category-hero .slide");
+let current = 0;
+
+function showSlide(index) {
+    slides.forEach((slide, i) => slide.style.display = i === index ? "block" : "none");
+}
+
+function nextSlide() {
+    current = (current + 1) % slides.length;
+    showSlide(current);
+}
+
+if(slides.length > 0) {
+    showSlide(current);
+    setInterval(nextSlide, 5000); // change every 5s
+}
+
+console.log("Couple Closet JS loaded");
+

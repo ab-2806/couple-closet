@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account - Couple Closet</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Couple Closet</div>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="lookbook.html">Lookbook</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-icons">
+            <div class="header-row">
+                <input type="text" placeholder="Search...">
+                <a href="account.html"><button>Account</button></a>
+                <a href="cart.html"><button>Cart (0)</button></a>
+            </div>
+            <div class="header-row">
+                <a href="shop.html"><button class="cta-btn">Shop the Vibe</button></a>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-container">
+        <h1 class="page-title">My Account</h1>
+        
+        <div class="account-container">
+            <div class="account-sidebar">
+                <ul>
+                    <li class="active" data-section="profile">Profile</li>
+                    <li data-section="orders">Orders</li>
+                    <li data-section="addresses">Addresses</li>
+                    <li data-section="wishlist">Wishlist</li>
+                    <li data-section="settings">Settings</li>
+                </ul>
+            </div>
+            
+            <div class="account-content">
+                <div class="account-section active" id="profile">
+                    <h3>Profile Information</h3>
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" value="John & Jane Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" value="couple@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" value="+1 234 567 8900">
+                    </div>
+                    <button class="save-btn">Save Changes</button>
+                </div>
+                
+                <div class="account-section" id="orders">
+                    <h3>Order History</h3>
+                    <div class="order-card">
+                        <h4>Order #12345</h4>
+                        <p>Date: Oct 15, 2025</p>
+                        <p>Total: $129.98</p>
+                        <p>Status: Delivered</p>
+                    </div>
+                    <div class="order-card">
+                        <h4>Order #12344</h4>
+                        <p>Date: Sep 28, 2025</p>
+                        <p>Total: $79.99</p>
+                        <p>Status: Delivered</p>
+                    </div>
+                    <div class="order-card">
+                        <h4>Order #12343</h4>
+                        <p>Date: Sep 10, 2025</p>
+                        <p>Total: $54.99</p>
+                        <p>Status: Delivered</p>
+                    </div>
+                </div>
+                
+                <div class="account-section" id="addresses">
+                    <h3>Saved Addresses</h3>
+                    <div class="address-card">
+                        <h4>Home</h4>
+                        <p>123 Love Street</p>
+                        <p>New York, NY 10001</p>
+                        <button class="edit-btn">Edit</button>
+                    </div>
+                    <div class="address-card">
+                        <h4>Work</h4>
+                        <p>456 Romance Avenue</p>
+                        <p>Brooklyn, NY 11201</p>
+                        <button class="edit-btn">Edit</button>
+                    </div>
+                </div>
+                
+                <div class="account-section" id="wishlist">
+                    <h3>My Wishlist</h3>
+                    <div class="wishlist-grid">
+                        <div class="wishlist-item">
+                            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=200&h=250&fit=crop" alt="Product">
+                            <p>Summer Vibes Set</p>
+                            <p class="price">$54.99</p>
+                        </div>
+                        <div class="wishlist-item">
+                            <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=200&h=250&fit=crop" alt="Product">
+                            <p>Cozy Winter Pair</p>
+                            <p class="price">$89.99</p>
+                        </div>
+                        <div class="wishlist-item">
+                            <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=200&h=250&fit=crop" alt="Product">
+                            <p>Gym Duo</p>
+                            <p class="price">$64.99</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="account-section" id="settings">
+                    <h3>Account Settings</h3>
+                    <div class="form-group">
+                        <label>Newsletter</label>
+                        <input type="checkbox" checked> Receive updates and special offers
+                    </div>
+                    <div class="form-group">
+                        <label>Change Password</label>
+                        <input type="password" placeholder="New Password">
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" placeholder="Confirm New Password">
+                    </div>
+                    <button class="save-btn">Update Settings</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="quick-links">
+            <ul>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="social-media">
+            <p>Follow @couplecloset</p>
+        </div>
+        <p>&copy; 2025 Couple Closet</p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/account.js"></script>
+</body>
+</html>
